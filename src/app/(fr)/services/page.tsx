@@ -3,7 +3,7 @@ import IntroPage from '@/components/IntroPage';
 import TitreSection from '@/components/TitreSection';
 import { SchemaParcours } from '@/components/Schemas';
 import { metadonneesPage } from '@/lib/metadonnees';
-import { FilAriane } from '@/components/JsonLd';
+import { FilAriane, JsonLd } from '@/components/JsonLd';
 
 export const generateMetadata = metadonneesPage('/services', 'fr', {
   title: 'Nos services d\'ingénierie pédagogique — XP-NOVA',
@@ -98,8 +98,21 @@ export default function ServicesPage() {
     },
   ];
 
+  const donneesStructurees = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: "Services d'ingénierie de la formation — XP-NOVA",
+    description: "Conception de dispositifs de formation professionnelle : diagnostic métiers, référentiels de compétences, curricula, contenus pédagogiques, outils d'évaluation, cahiers des charges et suivi pédagogique. L'animation est assurée par des organismes partenaires.",
+    serviceType: services.map((service) => service.title),
+    provider: { '@id': 'https://ingenierie-formation.xp-nova.com/#organisation' },
+    areaServed: { '@type': 'Country', name: 'Cameroon' },
+    url: 'https://ingenierie-formation.xp-nova.com/services',
+  };
+
   return (
-    <div className="flex flex-col">
+    <>
+      <JsonLd data={donneesStructurees} />
+      <div className="flex flex-col">
       <section className="py-16 px-6 bg-white">
         <div className="max-w-6xl mx-auto">
           <FilAriane langue="fr" cheminFr="/services" nom="Nos services d'ingénierie pédagogique" />
@@ -168,5 +181,6 @@ export default function ServicesPage() {
         </div>
       </section>
     </div>
+    </>
   );
 }
