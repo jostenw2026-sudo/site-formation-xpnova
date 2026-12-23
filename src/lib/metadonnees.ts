@@ -19,7 +19,7 @@ export const IMAGE_PARTAGE = {
   alt: { fr: `${NOM_DIVISION.fr} — XP-NOVA`, en: `${NOM_DIVISION.en} — XP-NOVA` },
 } as const;
 
-const LOCALE = { fr: "fr_FR", en: "en_GB" } as const;
+const LOCALE = { fr: "fr_CM", en: "en_GB" } as const;
 
 /**
  * generateMetadata d'une page, désignée par son chemin FRANÇAIS : title et
