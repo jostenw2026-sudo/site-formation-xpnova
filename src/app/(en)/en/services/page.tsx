@@ -67,7 +67,7 @@ export default function ServicesPage() {
         "Design competency assessment tools: knowledge tests, practical scenarios and objective observation grids.",
       description:
         "Design of assessment tools: knowledge tests, practical scenarios, observation grids.",
-      livrables: ['Assessment tests', 'Observation grids', 'Certificates'],
+      livrables: ['Assessment tests', 'Observation grids'],
       perimetre:
         "XP-NOVA designs assessment systems; administration and delivery in sessions are the responsibility of partner organizations.",
       duree: '10 to 20 days',
