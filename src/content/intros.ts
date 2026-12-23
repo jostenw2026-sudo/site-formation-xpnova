@@ -27,7 +27,7 @@ export const INTROS: Record<'fr' | 'en', Record<CleIntro, Intro>> = {
       points: [
         '7 services, du diagnostic des métiers au suivi pédagogique des formations déployées.',
         '7 publics, des promoteurs et coopératives aux programmes de développement et organismes de formation.',
-        "Un ancrage agricole et agro-industriel : les dispositifs partent des tâches réelles observées au Cameroun et en Afrique centrale.",
+        "Un ancrage dans l’ensemble de l’agrosystème : les dispositifs couvrent les métiers des filières végétales, animales, halieutiques, aquacoles et forestières, ainsi que leurs chaînes de valeur.",
       ],
     },
     services: {
@@ -109,7 +109,7 @@ export const INTROS: Record<'fr' | 'en', Record<CleIntro, Intro>> = {
       points: [
         '7 services, from professions diagnosis to pedagogical monitoring of the training deployed.',
         '7 audiences, from promoters and cooperatives to development programmes and training organisations.',
-        'An agricultural and agro-industrial focus: systems start from real tasks observed in Cameroon and Central Africa.',
+        'An agrosystem-wide focus: systems address occupations across plant, animal, fisheries, aquaculture and forestry value chains.',
       ],
     },
     services: {
