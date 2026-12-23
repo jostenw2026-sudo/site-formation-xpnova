@@ -4,7 +4,7 @@ import { SchemaRole } from '@/components/Schemas';
 import { metadonneesPage } from '@/lib/metadonnees';
 
 export const generateMetadata = metadonneesPage('/', 'fr', {
-  title: 'Ingénierie de la formation agricole — XP-NOVA',
+  title: 'Ingénierie de la formation pour l’agrosystème — XP-NOVA',
   description: 'Diagnostic métiers, référentiels de compétences, curricula, contenus et évaluation : XP-NOVA conçoit les formations des projets agro-systémiques.',
 });
 
