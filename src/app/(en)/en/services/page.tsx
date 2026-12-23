@@ -3,7 +3,7 @@ import IntroPage from '@/components/IntroPage';
 import TitreSection from '@/components/TitreSection';
 import { SchemaParcours } from '@/components/Schemas';
 import { metadonneesPage } from '@/lib/metadonnees';
-import { FilAriane } from '@/components/JsonLd';
+import { FilAriane, JsonLd } from '@/components/JsonLd';
 
 export const generateMetadata = metadonneesPage('/services', 'en', {
   title: 'Our training engineering services — XP-NOVA',
@@ -98,8 +98,21 @@ export default function ServicesPage() {
     },
   ];
 
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: 'Training engineering services — XP-NOVA',
+    description: "Design of professional training systems: job diagnostics, competency frameworks, curricula, learning content, assessment tools, specifications and monitoring. Delivery is provided by partner training organisations.",
+    serviceType: services.map((service) => service.title),
+    provider: { '@id': 'https://ingenierie-formation.xp-nova.com/#organisation' },
+    areaServed: { '@type': 'Country', name: 'Cameroon' },
+    url: 'https://ingenierie-formation.xp-nova.com/en/services',
+  };
+
   return (
-    <div className="flex flex-col">
+    <>
+      <JsonLd data={structuredData} />
+      <div className="flex flex-col">
       <section className="py-16 px-6 bg-white">
         <div className="max-w-6xl mx-auto">
           <FilAriane langue="en" cheminFr="/services" nom="Our Training Engineering Services" />
@@ -168,5 +181,6 @@ export default function ServicesPage() {
         </div>
       </section>
     </div>
+    </>
   );
 }
