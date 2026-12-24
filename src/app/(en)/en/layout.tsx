@@ -14,7 +14,7 @@ import { JsonLd, organisationLd } from "@/components/JsonLd";
 
 // Layout racine des pages anglaises (groupe (en), sans effet sur les URL : /en/…).
 // <html lang="en"> rendu au serveur (décision DG du 21/10/2026) ; reprend ce que
-// l'ancien layout racine unique apportait : polices, bandeau de recette, <body>.
+// l'ancien layout racine unique apportait aux pages /en : polices, bandeau de recette, <body>.
 
 // Indexation : gérée par src/proxy.ts (en-tête X-Robots-Tag hors production).
 
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   description: "Design of frameworks, curricula, content and assessments for agricultural and agro-industrial professional training in Cameroon and Central Africa.",
 };
 
-// Pages anglaises : liens vers la version anglaise (/en) des sites du groupe.
+// Pages anglaises : liens vers les sites du groupe dans leur version anglaise (/en).
 const divisions = [
   {
     key: 'agrovita',
@@ -48,7 +48,7 @@ const divisions = [
   {
     key: 'formation',
     name: 'TRAINING',
-    url: URL_SITES.formation,
+    url: `${URL_SITES.formation}/en`,
     accentColor: '#B4470F',
   },
 ];
@@ -76,7 +76,7 @@ export default function EnglishRootLayout({
       <body className="min-h-full flex flex-col">
         {/* Données structurées : la division, rattachée à l'organisation du groupe (src/components/JsonLd.tsx) */}
         <JsonLd data={organisationLd("en", String(metadata.description))} />
-        {/* Recette locale : bandeau rendu seulement si SITE_ENV=recette */}
+        {/* Recette locale : le bandeau est rendu seulement si SITE_ENV=recette */}
         <BandeauRecette />
         {/* Barre du groupe + navigation : un seul bloc collant (demande du DG, 20/10/2026) */}
         <div className="sticky top-0 z-50">
