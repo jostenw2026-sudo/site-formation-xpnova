@@ -238,7 +238,7 @@ export default function Footer({ lang = 'fr' }: FooterProps) {
                   href={e.href}
                   target="_blank"
                   rel="noopener"
-                  className="mt-0.5 block text-[0.78rem] text-white/40 hover:text-[#D4A017]"
+                  className="mt-0.5 block text-[0.78rem] text-white/80 hover:text-[#D4A017]"
                 >
                   {e.url.replace("https://", "")} ↗
                 </a>
