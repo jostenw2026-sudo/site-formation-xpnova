@@ -33,13 +33,21 @@ const ROUTES = [
 // le contenu change, et les moteurs cesseraient d'en tenir compte.
 const DATE_REVISION = "2026-10-25";
 
+// Révisions éditoriales ciblées du 23/12/2026 (accueils FR/EN et services FR/EN).
+const DATE_REVISION_PAGES: Record<string, string> = {
+  "/": "2026-12-23",
+  "/en": "2026-12-23",
+  "/services": "2026-12-23",
+  "/en/services": "2026-12-23",
+};
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return ROUTES.map((route) => {
     const cheminFr = route === "/en" ? "/" : route.startsWith("/en/") ? route.slice(3) : route;
     const langues = languesPour(cheminFr);
     return {
       url: `${URL_PRODUCTION}${route === "/" ? "" : route}`,
-      lastModified: DATE_REVISION,
+      lastModified: DATE_REVISION_PAGES[route] ?? DATE_REVISION,
       changeFrequency: "monthly",
       priority: route === "/" ? 1 : route === "/en" ? 0.8 : 0.6,
       ...(langues ? { alternates: { languages: langues } } : {}),
