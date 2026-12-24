@@ -55,7 +55,7 @@ export default function ContactPage() {
               href={lienWhatsapp(MESSAGES['fr'].defaut)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-4 py-3 bg-[#25D366] text-white rounded font-semibold hover:bg-[#1ebe5b] transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-4 py-3 bg-[#0B6B4F] text-white rounded font-semibold hover:bg-[#075E54] transition-colors"
             >
               <IconeWhatsApp />
               Écrire directement sur WhatsApp
@@ -64,10 +64,11 @@ export default function ContactPage() {
 
           <form onSubmit={handleSubmit} className="space-y-6">
             <div>
-              <label className="block text-sm font-semibold text-[#0D1F5C] mb-2">
+              <label htmlFor="type-besoin" className="block text-sm font-semibold text-[#0D1F5C] mb-2">
                 Type de besoin *
               </label>
               <select
+                id="type-besoin"
                 required
                 value={formData.type}
                 onChange={(e) => setFormData({ ...formData, type: e.target.value })}
