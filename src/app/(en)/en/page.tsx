@@ -5,7 +5,7 @@ import { metadonneesPage } from '@/lib/metadonnees';
 
 export const generateMetadata = metadonneesPage('/', 'en', {
   title: 'Professional Training Engineering — XP-NOVA',
-  description: 'We design professional training systems adapted to agro-system professions: competency frameworks, curricula, educational content and assessment tools.',
+  description: 'XP-NOVA designs training for agriculture, livestock, forestry, aquaculture and fisheries: occupational skills, curricula, learning content and assessment.',
 });
 
 export default function HomeEN() {
@@ -18,7 +18,7 @@ export default function HomeEN() {
             Design the skills that agro-systemic projects need
           </h1>
           <p className="text-lg text-[#E4E8F3] max-w-3xl">
-            We design professional training systems adapted to the realities of agro-system professions: competency frameworks, curricula, educational content and assessment tools. Partner training organizations lead the sessions.
+            We design professional training systems for agriculture, livestock, forestry, aquaculture and fisheries, as well as processing and value-adding activities. Partner training organisations deliver the sessions.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
