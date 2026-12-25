@@ -7,7 +7,7 @@ import { FilAriane, JsonLd } from '@/components/JsonLd';
 
 export const generateMetadata = metadonneesPage('/services', 'fr', {
   title: 'Nos services d\'ingénierie pédagogique — XP-NOVA',
-  description: 'Du diagnostic des compétences à l\'évaluation des acquis : référentiels, curricula, supports et évaluation. XP-NOVA conçoit, les partenaires animent.',
+  description: 'Ingénierie de formation pour agriculture, élevage, forêt, aquaculture et pêche : référentiels, curricula, supports et évaluation.',
 });
 
 export default function ServicesPage() {
@@ -102,7 +102,7 @@ export default function ServicesPage() {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: "Services d'ingénierie de la formation — XP-NOVA",
-    description: "Conception de dispositifs de formation professionnelle : diagnostic métiers, référentiels de compétences, curricula, contenus pédagogiques, outils d'évaluation, cahiers des charges et suivi pédagogique. L'animation est assurée par des organismes partenaires.",
+    description: "Ingénierie de formation pour l'agriculture, l'élevage, la forêt, l'aquaculture et la pêche : diagnostic métiers, référentiels, curricula, contenus et évaluation. Les organismes partenaires assurent l'animation.",
     serviceType: services.map((service) => service.title),
     provider: { '@id': 'https://ingenierie-formation.xp-nova.com/#organisation' },
     areaServed: { '@type': 'Country', name: 'Cameroon' },
@@ -115,10 +115,10 @@ export default function ServicesPage() {
       <div className="flex flex-col">
       <section className="py-16 px-6 bg-white">
         <div className="max-w-6xl mx-auto">
-          <FilAriane langue="fr" cheminFr="/services" nom="Nos services d'ingénierie pédagogique" />
-          <h1 className="text-4xl font-bold text-[#0D1F5C] mb-6">Nos services d'ingénierie pédagogique</h1>
+          <FilAriane langue="fr" cheminFr="/services" nom="Nos services d’ingénierie pédagogique" />
+          <h1 className="text-4xl font-bold text-[#0D1F5C] mb-6">Nos services d’ingénierie pédagogique</h1>
           <p className="text-lg text-[#5A6072] max-w-3xl">
-            Nous concevons des dispositifs de formation complets, du diagnostic des besoins en compétences jusqu'à l'évaluation des acquis. Nous concevons ; les organismes partenaires animent.
+            Nous concevons des dispositifs de formation pour les filières agricoles, animales, forestières, aquacoles et halieutiques, du diagnostic des compétences à l’évaluation. Les organismes partenaires animent.
           </p>
           <IntroPage cle="services" lang="fr">
             <SchemaParcours lang="fr" />
@@ -147,7 +147,7 @@ export default function ServicesPage() {
                   </ul>
                 </div>
                 <div className="mb-4">
-                  <h3 className="text-sm font-semibold text-[#0D1F5C] mb-2">Périmètre d'intervention</h3>
+                  <h3 className="text-sm font-semibold text-[#0D1F5C] mb-2">Périmètre d’intervention</h3>
                   <p className="text-sm text-[#5A6072]">{service.perimetre}</p>
                 </div>
                 <p className="text-sm text-[#5A6072] mt-auto">

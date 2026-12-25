@@ -7,7 +7,7 @@ import { FilAriane, JsonLd } from '@/components/JsonLd';
 
 export const generateMetadata = metadonneesPage('/services', 'en', {
   title: 'Our training engineering services — XP-NOVA',
-  description: 'From skills diagnostics to competency assessment: frameworks, curricula, materials and assessment tools. XP-NOVA designs; partner organisations deliver.',
+  description: 'Training engineering for agriculture, livestock, forestry, aquaculture and fisheries: frameworks, curricula, learning materials and assessment.',
 });
 
 export default function ServicesPage() {
@@ -102,7 +102,7 @@ export default function ServicesPage() {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'Training engineering services — XP-NOVA',
-    description: "Design of professional training systems: job diagnostics, competency frameworks, curricula, learning content, assessment tools, specifications and monitoring. Delivery is provided by partner training organisations.",
+    description: "Training engineering for agriculture, livestock, forestry, aquaculture and fisheries: occupational diagnostics, competency frameworks, curricula, learning content and assessment. Delivery is provided by partner organisations.",
     serviceType: services.map((service) => service.title),
     provider: { '@id': 'https://ingenierie-formation.xp-nova.com/#organisation' },
     areaServed: { '@type': 'Country', name: 'Cameroon' },
