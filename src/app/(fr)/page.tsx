@@ -18,7 +18,7 @@ export default function Home() {
             Concevoir les compétences dont les projets agro-systémiques ont besoin
           </h1>
           <p className="text-lg text-[#E4E8F3] max-w-3xl">
-            Nous concevons des dispositifs de formation professionnelle adaptés aux métiers de l'agriculture, de l'élevage, de la forêt, de l'aquaculture et de la pêche, ainsi qu'aux activités de transformation et de valorisation. Les organismes partenaires animent les sessions.
+            Nous concevons des dispositifs de formation professionnelle adaptés aux métiers de l’agriculture, de l’élevage, de la forêt, de l’aquaculture et de la pêche, ainsi qu’aux activités de transformation et de valorisation. Les organismes partenaires animent les sessions.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
@@ -51,7 +51,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto">
           <TitreSection titre="Notre rôle en une phrase" texte="La frontière qui structure tout le site : XP-NOVA conçoit, les organismes de formation animent." className="mb-4" />
           <p className="text-[#0D1F5C]">
-            <strong>Notre rôle :</strong> XP-NOVA conçoit les dispositifs de formation (référentiels, curricula, contenus, évaluations). L'animation des sessions, la mobilisation des formateurs et la gestion des participants sont assurées par des organismes de formation partenaires selon nos spécifications.
+            <strong>Notre rôle :</strong> XP-NOVA conçoit les dispositifs de formation (référentiels, curricula, contenus, évaluations). L’animation des sessions, la mobilisation des formateurs et la gestion des participants sont assurées par des organismes de formation partenaires selon nos spécifications.
           </p>
         </div>
       </section>
