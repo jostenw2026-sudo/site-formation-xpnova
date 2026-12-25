@@ -115,10 +115,10 @@ export default function ServicesPage() {
       <div className="flex flex-col">
       <section className="py-16 px-6 bg-white">
         <div className="max-w-6xl mx-auto">
-          <FilAriane langue="fr" cheminFr="/services" nom="Nos services d'ingénierie pédagogique" />
-          <h1 className="text-4xl font-bold text-[#0D1F5C] mb-6">Nos services d'ingénierie pédagogique</h1>
+          <FilAriane langue="fr" cheminFr="/services" nom="Nos services d’ingénierie pédagogique" />
+          <h1 className="text-4xl font-bold text-[#0D1F5C] mb-6">Nos services d’ingénierie pédagogique</h1>
           <p className="text-lg text-[#5A6072] max-w-3xl">
-            Nous concevons des dispositifs de formation pour les filières agricoles, animales, forestières, aquacoles et halieutiques, du diagnostic des compétences à l'évaluation. Les organismes partenaires animent.
+            Nous concevons des dispositifs de formation pour les filières agricoles, animales, forestières, aquacoles et halieutiques, du diagnostic des compétences à l’évaluation. Les organismes partenaires animent.
           </p>
           <IntroPage cle="services" lang="fr">
             <SchemaParcours lang="fr" />
@@ -147,7 +147,7 @@ export default function ServicesPage() {
                   </ul>
                 </div>
                 <div className="mb-4">
-                  <h3 className="text-sm font-semibold text-[#0D1F5C] mb-2">Périmètre d'intervention</h3>
+                  <h3 className="text-sm font-semibold text-[#0D1F5C] mb-2">Périmètre d’intervention</h3>
                   <p className="text-sm text-[#5A6072]">{service.perimetre}</p>
                 </div>
                 <p className="text-sm text-[#5A6072] mt-auto">
