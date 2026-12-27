@@ -1,37 +1,27 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import type { MouseEvent } from 'react';
 import { lienWhatsapp, MESSAGES } from '@/lib/whatsapp-public';
 
-// Bouton flottant WhatsApp, présent sur toutes les pages (décision DG du 21/10/2026).
-// Le message pré-rédigé cite la page d'où écrit le visiteur ; sur /contact il est masqué,
-// le formulaire portant déjà son propre bouton.
-
+// Lien du bandeau groupe, en français et en anglais.
 export default function BoutonWhatsApp({ lang = 'fr' }: { lang?: 'fr' | 'en' }) {
   const t = MESSAGES[lang];
-  const [href, setHref] = useState(lienWhatsapp(t.defaut));
-  const [masque, setMasque] = useState(false);
-
-  useEffect(() => {
-    const chemin = window.location.pathname;
-    setMasque(/\/contact\/?$/.test(chemin));
+  const citerPage = (e: MouseEvent<HTMLAnchorElement>) => {
     const titre = document.title.split('—')[0].trim();
-    setHref(lienWhatsapp(titre ? t.page(titre) : t.defaut));
-  }, [t]);
-
-  if (masque) return null;
+    if (titre) e.currentTarget.href = lienWhatsapp(t.page(titre));
+  };
 
   return (
     <a
-      href={href}
+      href={lienWhatsapp(t.defaut)} onClick={citerPage}
       target="_blank"
       rel="noopener noreferrer"
       aria-label={t.aria}
-      className="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-full bg-[#0B6B4F] px-4 py-3 text-sm font-semibold text-white shadow-lg hover:bg-[#075E54] focus:outline-none focus:ring-2 focus:ring-[#D4A017] print:hidden"
+      className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-full bg-[#0B6B4F] px-2 min-h-8 sm:px-3 text-xs font-bold text-white no-underline whitespace-nowrap hover:bg-[#075E54] hover:no-underline focus-visible:outline-2 focus-visible:outline-white print:hidden"
     >
       <IconeWhatsApp />
-      <span className="hidden sm:inline">{t.bouton}</span>
-      <span className="sm:hidden">{t.boutonCourt}</span>
+      <span className="hidden xl:inline">{t.bouton}</span>
+      <span className="hidden sm:inline xl:hidden">{t.boutonCourt}</span>
     </a>
   );
 }
