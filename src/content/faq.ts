@@ -1,7 +1,10 @@
+import { FOA, questionsFoa } from "./foa";
+import { LIBELLE_PROJET, lienProjet } from "@/components/BoutonProjet";
+
 // FAQ de la division Ingénierie de la formation (décision DG du 21/10/2026). Réponses alignées
 // sur la doctrine « nous concevons, les organismes de formation animent », les sept services
 // publiés et les conditions communes au groupe (dépôt gratuit, premier retour sous 48 h,
-// devis en FCFA après ouverture du dossier).
+// FOA facultatifs et devis de mission distinct).
 
 export interface QuestionFaq {
   q: string;
@@ -93,9 +96,10 @@ export const FAQ: Record<'fr' | 'en', ThemeFaq[]> = {
       questions: [
         {
           q: 'Combien coûte une première demande ?',
-          r: "Rien. Le dépôt d'une demande est gratuit et sans engagement. Vous recevez un premier retour sous 48 h ouvrées. Le devis de mission, en FCFA, n'est établi qu'après ouverture du dossier, une fois le besoin cadré : métiers visés, effectifs, services demandés, lieu et calendrier.",
-          lien: { label: 'Déposer une demande', href: '/contact' },
+          r: FOA.fr.intro + " Vous recevez un premier retour sous 48 h ouvrées. Le devis de mission en FCFA tient compte des métiers visés, des effectifs, des services demandés, du lieu et du calendrier.",
+          lien: { label: LIBELLE_PROJET.fr, href: lienProjet(false) },
         },
+        ...questionsFoa("fr"),
         {
           q: 'De quoi dépend le montant du devis ?',
           r: "Du nombre de métiers et de compétences à couvrir, des services commandés, du volume de contenus à produire et des déplacements nécessaires pour observer le travail réel. Les frais de mission sur site sont indiqués séparément. Le devis détaille chaque livrable, en FCFA, et aucune prestation non prévue n'est facturée sans accord écrit.",
@@ -198,9 +202,10 @@ export const FAQ: Record<'fr' | 'en', ThemeFaq[]> = {
       questions: [
         {
           q: 'What does a first request cost?',
-          r: 'Nothing. Submitting a request is free and without commitment. You receive a first reply within 48 working hours. The mission quote, in FCFA, is issued only after the file is opened, once the need is scoped: target professions, headcount, services requested, location and schedule.',
-          lien: { label: 'Submit a request', href: '/en/contact' },
+          r: FOA.en.intro + " We reply within 48 working hours. The assignment quote in FCFA reflects the target professions, headcount, services requested, location and schedule.",
+          lien: { label: LIBELLE_PROJET.en, href: lienProjet(true) },
         },
+        ...questionsFoa("en"),
         {
           q: 'What does the quote depend on?',
           r: 'On the number of professions and skills to cover, the services ordered, the volume of content to produce and the travel needed to observe real work. Site mission expenses are shown separately. The quote details each deliverable, in FCFA, and no unplanned service is invoiced without written agreement.',

@@ -11,6 +11,7 @@ export const PAGES_MIROIR = [
   '/references',
   '/a-propos',
   '/faq',
+  '/conditions-foa',
   '/blog',
   '/carrieres',
   '/contact',
